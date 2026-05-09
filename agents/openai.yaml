@@ -1,0 +1,4 @@
+interface:
+  display_name: "PubMed EasyScholar"
+  short_description: "PubMed searches enriched with EasyScholar journal metrics."
+  default_prompt: "Use $pubmed-easyscholar to search PubMed and enrich the results with EasyScholar journal rankings."
